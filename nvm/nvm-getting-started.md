@@ -27,7 +27,7 @@ Dùng [nvm-windows](https://github.com/coreybutler/nvm-windows): tải file `nvm
 
 | Mục đích | Lệnh |
 |---|---|
-| Cài bản LTS mới nhất | `nvm install --lts` |
+| Cài bản LTS mới nhất | `nvm install lts` |
 | Cài phiên bản cụ thể | `nvm install 20` hoặc `nvm install 20.11.0` |
 | Xem các bản đã cài | `nvm ls` |
 | Xem các bản có thể cài | `nvm ls-remote` (Windows: `nvm list available`) |
